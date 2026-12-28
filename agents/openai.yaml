@@ -1,0 +1,14 @@
+interface:
+  display_name: Shia tafsir
+  short_description: Study Qur’an verses with Arabic and Persian Shiʿa sources
+  default_prompt: Use $shia-tafsir to translate Qur’an 3:191 and compare Arabic and
+    Persian Twelver commentaries in English.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
